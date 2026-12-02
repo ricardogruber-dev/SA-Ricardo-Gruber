@@ -115,7 +115,7 @@
                 <td class="num">
                   <form action="{{ url_for('detalhe_conserto', conserto_id=conserto.id) }}" method="post" style="display:inline" onsubmit="return confirm('Remover {{ item.nome }} (x{{ item.quantidade }}) deste conserto? A quantidade será devolvida ao estoque.');">
                     <input type="hidden" name="acao" value="remover_peca">
-                    <input type="hidden" name="indice_item" value="{{ loop.index0 }}">
+                    <input type="hidden" name="item_id" value="{{ item.id }}">
                     <button type="submit" class="perigo btn-sm">Excluir</button>
                   </form>
                 </td>

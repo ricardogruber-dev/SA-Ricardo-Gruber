@@ -69,7 +69,7 @@
         {% if consertos %}
           {% for c in consertos %}
             <!-- Define dinamicamente a classe CSS do selo de acordo com o status do conserto -->
-            {% set classe_selo = 's-pendente' if c.situacao.value == 'Pendente' else ('s-exec' if c.situacao.value == 'Em execução' else 's-ok') %}
+            {% set classe_selo = 's-pendente' if c.situacao.value == 'Pendente' else ('s-exec' if c.situacao.value == 'Em execução' else ('s-cancelado' if c.situacao.value == 'Cancelado' else 's-ok')) %}
             <tr>
               <!-- Formata o ID com 4 dígitos preenchidos com zeros à esquerda (ex: #0001) -->
               <td class="placa-id">#{{ "%04d"|format(c.id) }}</td>
