@@ -84,7 +84,6 @@ Em seguida, as *triggers* do banco aplicam automaticamente as regras de negócio
 - **PostgreSQL** 11 ou superior
 - Bibliotecas Python: **`Flask`** e **`psycopg2-binary`** (ou `psycopg2`)
 
-> TODO: o projeto não tem `requirements.txt`. Crie-o com `pip freeze > requirements.txt` para fixar as versões usadas.
 
 ### Ambiente virtual e instalação
 
@@ -174,7 +173,7 @@ SELECT id, nome, quantidade, preco_venda
 
 ## 5. Configuração das variáveis de ambiente
 
-O `app.py` lê as variáveis do ambiente do sistema (não há `.env` nem `.env.example`; TODO: criar um `.env.example`). Há duas formas de configurar a conexão com o banco.
+O `app.py` lê as variáveis do ambiente do sistema. Há duas formas de configurar a conexão com o banco.
 
 ### Opção A – URL única
 
